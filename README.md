@@ -42,9 +42,10 @@ Through this project, I practiced:
 - Using JSON.stringify() and JSON.parse()
 - Building responsive layouts
 
-## 🔗 Live Demo
 
-(Add your Vercel link here)
+##Live Demo
+
+https://todolist-ten-pied.vercel.app/
 
 ## 📂 Project Structure
 Todo-List-App/
